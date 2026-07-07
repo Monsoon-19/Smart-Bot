@@ -1,5 +1,7 @@
 # AI SmartBot — ChatGPT Clone (MERN Stack)
 
+**🌐 [Live Demo](https://your-demo-url-here.com)** | **⭐ Star this repository!**
+
 A production-ready, full-stack AI SmartBot web application built with the MERN stack. Features a modern ChatGPT-style interface with streaming responses, conversation management, authentication, and multi-provider AI support.
 
 ## Features
